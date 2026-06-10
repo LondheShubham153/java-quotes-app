@@ -1,5 +1,5 @@
-# Use the official OpenJDK 17 image as the base image
-FROM openjdk:17-jdk-alpine
+# Use the official  amazoncorretto:17-alpine image as the base image
+FROM amazoncorretto:17-alpine
 
 # Set metadata
 LABEL maintainer="trainwithshubham@gmail.com"
